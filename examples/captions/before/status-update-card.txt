@@ -1,0 +1,10 @@
+Weekly status updates from bullet notes
+
+Copy this prompt:
+Write a status update from my bullet notes. Stick to the notes.
+
+The fictional example shows a shortlist of three venues.
+
+Tested with one AI assistant in one session. Results can differ between runs.
+
+#statusupdates #meetingnotes #aiatwork

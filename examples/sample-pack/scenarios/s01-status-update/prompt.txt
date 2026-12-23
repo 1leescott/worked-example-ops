@@ -1,0 +1,6 @@
+Write a status update from my bullet notes. Keep it under 120 words.
+Organise it under four headings: Overall status, Done, Next, Blockers.
+Stick to the notes. When the notes do not make the overall status clear, write "Status unclear from notes".
+
+Notes:
+[PASTE YOUR NOTES]

@@ -1,0 +1,8 @@
+Draft a timed agenda for the meeting described below.
+Give each item a time in minutes, and make the times total the meeting length.
+List prep only where the request says who prepares what. Otherwise write "Not stated".
+List anything the request leaves unclear.
+
+Meeting length: [LENGTH]
+Meeting request:
+[PASTE THE REQUEST]

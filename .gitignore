@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Build output
+/build/
+**/build/
+*.pdf
+*.zip
+*.xlsx
+_pack.html
+_pages.json
+
+# Secrets and local config (never commit these)
+.env
+.env.*
+*.key
+*.pem
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

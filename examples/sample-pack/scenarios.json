@@ -1,0 +1,43 @@
+[
+  {
+    "id": "s01-status-update",
+    "number": "01",
+    "finder": "Write a weekly status update from bullet notes",
+    "title": "Write a weekly status update from bullet notes",
+    "when": "Use this when you have bullet notes and need a short update for a manager or a team.",
+    "decide_first": [
+      "Who will read it, and how long should it be?",
+      "Is the overall status yours to state, or should the notes decide it?"
+    ],
+    "notes": [
+      "The answer kept the notes' wording for the delay and did not add a cause."
+    ],
+    "checks": [
+      "The Done, Next and Blockers sections match the notes.",
+      "No task was added.",
+      "The update stays under the word limit."
+    ],
+    "test_record": "Demo output saved for this example."
+  },
+  {
+    "id": "s02-meeting-agenda",
+    "number": "02",
+    "finder": "Draft a timed agenda from a meeting request",
+    "title": "Draft a timed agenda from a meeting request",
+    "when": "Use this when someone asks for a meeting and you want an agenda with times.",
+    "decide_first": [
+      "How long is the meeting?",
+      "Which topics must be covered?"
+    ],
+    "notes": [
+      "The item times totalled the meeting length.",
+      "Prep was listed as \"Not stated\" where the request did not say."
+    ],
+    "checks": [
+      "Each requested topic appears on the agenda.",
+      "Item times total the stated meeting length.",
+      "Preparation is listed only where the request assigns it."
+    ],
+    "test_record": "Demo output saved for this example."
+  }
+]

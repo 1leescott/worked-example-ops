@@ -1,0 +1,32 @@
+{
+  "name": "Sample Prompt Pack",
+  "slug": "Sample-Prompt-Pack",
+  "version": "Example 1.0",
+  "subtitle": "A small demo pack that shows the build pipeline: prompts, fictional inputs, saved AI answers and checks.",
+  "cover_pill": "Demo content · all examples fictional",
+  "cover_footer": [
+    "Worked Example ops toolkit",
+    "Example 1.0 · Demo content only, not a product."
+  ],
+  "contents_heading": "Find your situation",
+  "contents_lede": "Start with the task in front of you. Every scenario follows the same order.",
+  "front_matter": [
+    {
+      "id": "howto",
+      "title": "How to use any prompt",
+      "body_md": "1. Copy the prompt from the scenario page or from `prompts/` in the download.\n2. Replace every [BRACKET] with your own material.\n3. Read the answer against the checklist before you use it.\n\nUse fictional or non-confidential material while you practise, and follow your employer's rules on AI tools."
+    }
+  ],
+  "back_matter": [
+    {
+      "id": "checklist",
+      "title": "One-page checklist",
+      "body_md": "- Every fact in the answer appears in your input.\n- Nothing is promised or decided that you did not write.\n- Missing details are marked, not invented.\n- Names, dates and numbers match the input exactly."
+    },
+    {
+      "id": "about",
+      "title": "About this example",
+      "body_md": "This pack is demo content for the open-source build scripts in `worked-example-ops`. It is not a Worked Example product. All examples are fictional."
+    }
+  ]
+}

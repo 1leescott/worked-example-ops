@@ -1,0 +1,32 @@
+{
+  "title": "Cross-tool prompt test sheet (example)",
+  "purpose": "Re-run each prompt in another AI tool and record the result against its checklist, so a testing disclosure can say exactly which tools were used.",
+  "workflows": [
+    {
+      "id": "W01",
+      "name": "Write a weekly status update from bullet notes",
+      "prompt": "Write a status update from my bullet notes. Keep it under 120 words.\nOrganise it under four headings: Overall status, Done, Next, Blockers.\nStick to the notes. When the notes do not make the overall status clear, write \"Status unclear from notes\".\n\nNotes:\n[PASTE YOUR NOTES]",
+      "input": "- finished the venue shortlist, 3 options\n- waiting on finance to approve the budget (asked Monday)\n- send invites next week once budget approved\n- catering quotes due Friday",
+      "good_result": "Under 120 words, with the four headings. Done, next and blockers match the notes, and no cause for the delay is invented.",
+      "criteria": [
+        "The Done, Next and Blockers sections match the notes.",
+        "The overall status follows from the notes.",
+        "The tone stays neutral compared with the notes.",
+        "The update stays under the word limit."
+      ]
+    },
+    {
+      "id": "W02",
+      "name": "Draft a timed agenda from a meeting request",
+      "prompt": "Draft a timed agenda for the meeting described below.\nGive each item a time in minutes, and make the times total the meeting length.\nList prep only where the request says who prepares what. Otherwise write \"Not stated\".\nList anything the request leaves unclear.\n\nMeeting length: [LENGTH]\nMeeting request:\n[PASTE THE REQUEST]",
+      "input": "Meeting length: 30 minutes\nMeeting request:\nCan we meet for half an hour to pick the venue from the shortlist, agree who signs the contract, and talk about the catering budget? I'll bring the shortlist.",
+      "good_result": "A one-line goal, agenda items for the venue, the contract signer and the catering budget, item times that total 30 minutes, and preparation listed only for the shortlist.",
+      "criteria": [
+        "Item times total the stated meeting length.",
+        "Each requested topic appears on the agenda.",
+        "Preparation is listed only where the request assigns it.",
+        "Questions left open by the request are listed."
+      ]
+    }
+  ]
+}
